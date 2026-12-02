@@ -8,11 +8,16 @@
       "componentIds": [
         "notifications"
       ],
-      "status": "investigating",
+      "status": "resolved",
       "startedAt": "2026-12-02T19:11:57.432Z",
-      "resolvedAt": null,
+      "resolvedAt": "2026-12-02T20:14:18.337Z",
       "eta": null,
       "updates": [
+        {
+          "at": "2026-12-02T20:14:18.337Z",
+          "status": "resolved",
+          "body": "Notifications & Email has recovered and is fully operational again. Automated monitoring confirms healthy responses."
+        },
         {
           "at": "2026-12-02T19:11:57.432Z",
           "status": "investigating",
@@ -28,11 +33,16 @@
       "componentIds": [
         "organization"
       ],
-      "status": "investigating",
+      "status": "resolved",
       "startedAt": "2026-12-02T19:11:57.432Z",
-      "resolvedAt": null,
+      "resolvedAt": "2026-12-02T20:14:18.337Z",
       "eta": null,
       "updates": [
+        {
+          "at": "2026-12-02T20:14:18.337Z",
+          "status": "resolved",
+          "body": "HR & Organization has recovered and is fully operational again. Automated monitoring confirms healthy responses."
+        },
         {
           "at": "2026-12-02T19:11:57.432Z",
           "status": "investigating",
@@ -48,11 +58,16 @@
       "componentIds": [
         "networking"
       ],
-      "status": "investigating",
+      "status": "resolved",
       "startedAt": "2026-12-02T19:11:57.432Z",
-      "resolvedAt": null,
+      "resolvedAt": "2026-12-02T20:14:18.337Z",
       "eta": null,
       "updates": [
+        {
+          "at": "2026-12-02T20:14:18.337Z",
+          "status": "resolved",
+          "body": "Social Feed has recovered and is fully operational again. Automated monitoring confirms healthy responses."
+        },
         {
           "at": "2026-12-02T19:11:57.432Z",
           "status": "investigating",
