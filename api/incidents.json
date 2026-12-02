@@ -1,6 +1,66 @@
 {
   "incidents": [
     {
+      "id": "auto-prod-notifications-1796238717432",
+      "source": "auto",
+      "title": "Notifications & Email degraded performance",
+      "impact": "minor",
+      "componentIds": [
+        "notifications"
+      ],
+      "status": "investigating",
+      "startedAt": "2026-12-02T19:11:57.432Z",
+      "resolvedAt": null,
+      "eta": null,
+      "updates": [
+        {
+          "at": "2026-12-02T19:11:57.432Z",
+          "status": "investigating",
+          "body": "Automated monitoring detected that Notifications & Email is responding slowly or partially. Our team has been alerted."
+        }
+      ]
+    },
+    {
+      "id": "auto-prod-organization-1796238717432",
+      "source": "auto",
+      "title": "HR & Organization degraded performance",
+      "impact": "minor",
+      "componentIds": [
+        "organization"
+      ],
+      "status": "investigating",
+      "startedAt": "2026-12-02T19:11:57.432Z",
+      "resolvedAt": null,
+      "eta": null,
+      "updates": [
+        {
+          "at": "2026-12-02T19:11:57.432Z",
+          "status": "investigating",
+          "body": "Automated monitoring detected that HR & Organization is responding slowly or partially. Our team has been alerted."
+        }
+      ]
+    },
+    {
+      "id": "auto-prod-networking-1796238717432",
+      "source": "auto",
+      "title": "Social Feed degraded performance",
+      "impact": "minor",
+      "componentIds": [
+        "networking"
+      ],
+      "status": "investigating",
+      "startedAt": "2026-12-02T19:11:57.432Z",
+      "resolvedAt": null,
+      "eta": null,
+      "updates": [
+        {
+          "at": "2026-12-02T19:11:57.432Z",
+          "status": "investigating",
+          "body": "Automated monitoring detected that Social Feed is responding slowly or partially. Our team has been alerted."
+        }
+      ]
+    },
+    {
       "id": "auto-prod-aggregate-1795478022154",
       "source": "auto",
       "aggregate": true,
