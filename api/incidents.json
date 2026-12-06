@@ -1,6 +1,30 @@
 {
   "incidents": [
     {
+      "id": "auto-prod-aggregate-1796521187763",
+      "source": "auto",
+      "aggregate": true,
+      "title": "Multiple services degraded",
+      "impact": "minor",
+      "componentIds": [
+        "auth",
+        "networking",
+        "organization",
+        "notifications"
+      ],
+      "status": "investigating",
+      "startedAt": "2026-12-06T01:39:47.763Z",
+      "resolvedAt": null,
+      "eta": null,
+      "updates": [
+        {
+          "at": "2026-12-06T01:39:47.763Z",
+          "status": "investigating",
+          "body": "Automated monitoring detected that multiple services are affected (Authentication & SSO, Social Feed, HR & Organization, Notifications & Email). Our team has been alerted."
+        }
+      ]
+    },
+    {
       "id": "auto-prod-notifications-1796238717432",
       "source": "auto",
       "title": "Notifications & Email degraded performance",

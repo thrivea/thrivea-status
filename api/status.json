@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T01:26:44.212Z",
-  "overall": "operational",
+  "generatedAt": "2026-12-06T01:39:47.763Z",
+  "overall": "degraded",
   "environment": {
     "id": "prod",
     "name": "Thrivea Cloud",
@@ -30,7 +30,7 @@
       "description": "Core gRPC/REST API that the Thrivea web app talks to.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 1602,
+      "latencyMs": 665,
       "history": [
         {
           "date": "2026-09-08",
@@ -580,8 +580,8 @@
       "name": "Authentication & SSO",
       "description": "Sign-in, identity, single sign-on and workspace federation.",
       "group": "cloud",
-      "status": "operational",
-      "latencyMs": 933,
+      "status": "degraded",
+      "latencyMs": 522,
       "history": [
         {
           "date": "2026-09-08",
@@ -1119,20 +1119,20 @@
         },
         {
           "date": "2026-12-06",
-          "uptime": 1,
+          "uptime": 0.8333333333333334,
           "down": 0,
-          "degraded": 0
+          "degraded": 1
         }
       ],
-      "uptime90": 0.9956959272853363
+      "uptime90": 0.9938440754334844
     },
     {
       "id": "networking",
       "name": "Social Feed",
       "description": "Company feed, posts, audience and messaging.",
       "group": "cloud",
-      "status": "operational",
-      "latencyMs": 933,
+      "status": "degraded",
+      "latencyMs": 522,
       "history": [
         {
           "date": "2026-09-08",
@@ -1670,20 +1670,20 @@
         },
         {
           "date": "2026-12-06",
-          "uptime": 1,
+          "uptime": 0.8333333333333334,
           "down": 0,
-          "degraded": 0
+          "degraded": 1
         }
       ],
-      "uptime90": 0.9952507207271634
+      "uptime90": 0.9933988688753115
     },
     {
       "id": "organization",
       "name": "HR & Organization",
       "description": "Employee records, jobs, compensation and workflows.",
       "group": "cloud",
-      "status": "operational",
-      "latencyMs": 933,
+      "status": "degraded",
+      "latencyMs": 522,
       "history": [
         {
           "date": "2026-09-08",
@@ -2221,20 +2221,20 @@
         },
         {
           "date": "2026-12-06",
-          "uptime": 1,
+          "uptime": 0.8333333333333334,
           "down": 0,
-          "degraded": 0
+          "degraded": 1
         }
       ],
-      "uptime90": 0.9922375380529638
+      "uptime90": 0.9903856862011119
     },
     {
       "id": "notifications",
       "name": "Notifications & Email",
       "description": "Email, push and in-app notifications.",
       "group": "cloud",
-      "status": "operational",
-      "latencyMs": 933,
+      "status": "degraded",
+      "latencyMs": 522,
       "history": [
         {
           "date": "2026-09-08",
@@ -2772,12 +2772,12 @@
         },
         {
           "date": "2026-12-06",
-          "uptime": 1,
+          "uptime": 0.8333333333333334,
           "down": 0,
-          "degraded": 0
+          "degraded": 1
         }
       ],
-      "uptime90": 0.9952507207271634
+      "uptime90": 0.9933988688753115
     },
     {
       "id": "database",
@@ -2785,7 +2785,7 @@
       "description": "Primary PostgreSQL data store.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 933,
+      "latencyMs": 522,
       "history": [
         {
           "date": "2026-09-08",
@@ -3336,7 +3336,7 @@
       "description": "Async processing: projections, schedulers, integrations.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 933,
+      "latencyMs": 522,
       "history": [
         {
           "date": "2026-09-08",
@@ -3882,8 +3882,57 @@
       "uptime90": 0.9990897661342649
     }
   ],
-  "activeIncidents": [],
+  "activeIncidents": [
+    {
+      "id": "auto-prod-aggregate-1796521187763",
+      "source": "auto",
+      "aggregate": true,
+      "title": "Multiple services degraded",
+      "impact": "minor",
+      "componentIds": [
+        "auth",
+        "networking",
+        "organization",
+        "notifications"
+      ],
+      "status": "investigating",
+      "startedAt": "2026-12-06T01:39:47.763Z",
+      "resolvedAt": null,
+      "eta": null,
+      "updates": [
+        {
+          "at": "2026-12-06T01:39:47.763Z",
+          "status": "investigating",
+          "body": "Automated monitoring detected that multiple services are affected (Authentication & SSO, Social Feed, HR & Organization, Notifications & Email). Our team has been alerted."
+        }
+      ]
+    }
+  ],
   "recentIncidents": [
+    {
+      "id": "auto-prod-aggregate-1796521187763",
+      "source": "auto",
+      "aggregate": true,
+      "title": "Multiple services degraded",
+      "impact": "minor",
+      "componentIds": [
+        "auth",
+        "networking",
+        "organization",
+        "notifications"
+      ],
+      "status": "investigating",
+      "startedAt": "2026-12-06T01:39:47.763Z",
+      "resolvedAt": null,
+      "eta": null,
+      "updates": [
+        {
+          "at": "2026-12-06T01:39:47.763Z",
+          "status": "investigating",
+          "body": "Automated monitoring detected that multiple services are affected (Authentication & SSO, Social Feed, HR & Organization, Notifications & Email). Our team has been alerted."
+        }
+      ]
+    },
     {
       "id": "auto-prod-notifications-1796238717432",
       "source": "auto",
