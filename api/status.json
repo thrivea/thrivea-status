@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:44:05.453Z",
+  "generatedAt": "2026-12-06T23:53:51.369Z",
   "overall": "operational",
   "environment": {
     "id": "prod",
@@ -30,7 +30,7 @@
       "description": "Core gRPC/REST API that the Thrivea web app talks to.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 666,
+      "latencyMs": 757,
       "history": [
         {
           "date": "2026-09-08",
@@ -581,7 +581,7 @@
       "description": "Sign-in, identity, single sign-on and workspace federation.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 626,
+      "latencyMs": 546,
       "history": [
         {
           "date": "2026-09-08",
@@ -1119,12 +1119,12 @@
         },
         {
           "date": "2026-12-06",
-          "uptime": 0.9923076923076923,
+          "uptime": 0.9923664122137404,
           "down": 0,
           "degraded": 1
         }
       ],
-      "uptime90": 0.9956104571998662
+      "uptime90": 0.9956111096432667
     },
     {
       "id": "networking",
@@ -1132,7 +1132,7 @@
       "description": "Company feed, posts, audience and messaging.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 626,
+      "latencyMs": 546,
       "history": [
         {
           "date": "2026-09-08",
@@ -1670,12 +1670,12 @@
         },
         {
           "date": "2026-12-06",
-          "uptime": 0.9923076923076923,
+          "uptime": 0.9923664122137404,
           "down": 0,
           "degraded": 1
         }
       ],
-      "uptime90": 0.9951652506416933
+      "uptime90": 0.9951659030850938
     },
     {
       "id": "organization",
@@ -1683,7 +1683,7 @@
       "description": "Employee records, jobs, compensation and workflows.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 626,
+      "latencyMs": 546,
       "history": [
         {
           "date": "2026-09-08",
@@ -2221,12 +2221,12 @@
         },
         {
           "date": "2026-12-06",
-          "uptime": 0.9923076923076923,
+          "uptime": 0.9923664122137404,
           "down": 0,
           "degraded": 1
         }
       ],
-      "uptime90": 0.9921520679674937
+      "uptime90": 0.9921527204108942
     },
     {
       "id": "notifications",
@@ -2234,7 +2234,7 @@
       "description": "Email, push and in-app notifications.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 626,
+      "latencyMs": 546,
       "history": [
         {
           "date": "2026-09-08",
@@ -2772,12 +2772,12 @@
         },
         {
           "date": "2026-12-06",
-          "uptime": 0.9923076923076923,
+          "uptime": 0.9923664122137404,
           "down": 0,
           "degraded": 1
         }
       ],
-      "uptime90": 0.9951652506416933
+      "uptime90": 0.9951659030850938
     },
     {
       "id": "database",
@@ -2785,7 +2785,7 @@
       "description": "Primary PostgreSQL data store.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 626,
+      "latencyMs": 546,
       "history": [
         {
           "date": "2026-09-08",
@@ -3336,7 +3336,7 @@
       "description": "Async processing: projections, schedulers, integrations.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 626,
+      "latencyMs": 546,
       "history": [
         {
           "date": "2026-09-08",
