@@ -1,6 +1,26 @@
 {
   "incidents": [
     {
+      "id": "auto-dev-api-1796639126080",
+      "source": "auto",
+      "title": "Application API degraded performance",
+      "impact": "minor",
+      "componentIds": [
+        "api"
+      ],
+      "status": "investigating",
+      "startedAt": "2026-12-07T10:25:26.080Z",
+      "resolvedAt": null,
+      "eta": null,
+      "updates": [
+        {
+          "at": "2026-12-07T10:25:26.080Z",
+          "status": "investigating",
+          "body": "Automated monitoring detected that Application API is responding slowly or partially. Our team has been alerted."
+        }
+      ]
+    },
+    {
       "id": "auto-dev-api-1796526898372",
       "source": "auto",
       "title": "Application API outage",
