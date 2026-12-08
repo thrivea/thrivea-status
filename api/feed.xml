@@ -4,7 +4,7 @@
   <link href="https://status.thrivea.com/feed.xml" rel="self"/>
   <link href="https://status.thrivea.com"/>
   <id>https://status.thrivea.com/</id>
-  <updated>2026-12-08T14:10:38.218Z</updated>
+  <updated>2026-12-08T14:25:48.727Z</updated>
   <entry>
     <id>tag:status.thrivea.com,2026:prod:auto-prod-aggregate-1796521187763</id>
     <title>Multiple services degraded (resolved)</title>
@@ -150,13 +150,6 @@
     <title>Multiple services degraded (resolved)</title>
     <updated>2026-11-23T14:36:04.831Z</updated>
     <link href="https://status.thrivea.com/#auto-prod-aggregate-1795443939988"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;resolved&lt;/strong&gt; — The platform-wide outage has cleared. Any remaining component issues are tracked individually.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;investigating&lt;/strong&gt; — Automated monitoring detected that multiple services are affected (Authentication &amp;amp; SSO, Social Feed, HR &amp;amp; Organization, Notifications &amp;amp; Email). Our team has been alerted.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:status.thrivea.com,2026:prod:auto-prod-aggregate-1795442033462</id>
-    <title>Multiple services degraded (resolved)</title>
-    <updated>2026-11-23T14:11:37.151Z</updated>
-    <link href="https://status.thrivea.com/#auto-prod-aggregate-1795442033462"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;resolved&lt;/strong&gt; — The platform-wide outage has cleared. Any remaining component issues are tracked individually.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;investigating&lt;/strong&gt; — Automated monitoring detected that multiple services are affected (Authentication &amp;amp; SSO, Social Feed, HR &amp;amp; Organization, Notifications &amp;amp; Email). Our team has been alerted.&lt;/p&gt;</content>
   </entry>
   <entry>
