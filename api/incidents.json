@@ -395,35 +395,6 @@
       ]
     },
     {
-      "id": "auto-prod-aggregate-1795458368931",
-      "source": "auto",
-      "aggregate": true,
-      "title": "Multiple services degraded",
-      "impact": "minor",
-      "componentIds": [
-        "auth",
-        "networking",
-        "organization",
-        "notifications"
-      ],
-      "status": "resolved",
-      "startedAt": "2026-11-23T18:26:08.931Z",
-      "resolvedAt": "2026-11-23T18:36:50.477Z",
-      "eta": null,
-      "updates": [
-        {
-          "at": "2026-11-23T18:36:50.477Z",
-          "status": "resolved",
-          "body": "The platform-wide outage has cleared. Any remaining component issues are tracked individually."
-        },
-        {
-          "at": "2026-11-23T18:26:08.931Z",
-          "status": "investigating",
-          "body": "Automated monitoring detected that multiple services are affected (Authentication & SSO, Social Feed, HR & Organization, Notifications & Email). Our team has been alerted."
-        }
-      ]
-    },
-    {
       "source": "manual",
       "resolvedAt": "2026-07-03T07:21:00.000Z",
       "eta": null,
