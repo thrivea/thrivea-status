@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T13:15:44.673Z",
+  "generatedAt": "2026-12-10T13:29:40.305Z",
   "overall": "operational",
   "environment": {
     "id": "dev",
@@ -30,7 +30,7 @@
       "description": "Core gRPC/REST API on the dev environment.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 513,
+      "latencyMs": 515,
       "history": [
         {
           "date": "2026-09-12",
@@ -568,12 +568,12 @@
         },
         {
           "date": "2026-12-10",
-          "uptime": 0.9787234042553191,
+          "uptime": 0.9791666666666666,
           "down": 0,
           "degraded": 1
         }
       ],
-      "uptime90": 0.9894491725211967
+      "uptime90": 0.9894540976591006
     },
     {
       "id": "auth",
