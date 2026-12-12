@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T11:46:33.660Z",
+  "generatedAt": "2026-12-12T11:55:19.773Z",
   "overall": "operational",
   "environment": {
     "id": "dev",
@@ -30,7 +30,7 @@
       "description": "Core gRPC/REST API on the dev environment.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 459,
+      "latencyMs": 467,
       "history": [
         {
           "date": "2026-09-14",
