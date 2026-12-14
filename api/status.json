@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T17:37:59.878Z",
+  "generatedAt": "2026-12-14T17:44:22.429Z",
   "overall": "degraded",
   "environment": {
     "id": "prod",
@@ -30,7 +30,7 @@
       "description": "Core gRPC/REST API that the Thrivea web app talks to.",
       "group": "cloud",
       "status": "degraded",
-      "latencyMs": 668,
+      "latencyMs": 473,
       "history": [
         {
           "date": "2026-09-16",
@@ -568,12 +568,12 @@
         },
         {
           "date": "2026-12-14",
-          "uptime": 0.8923076923076924,
+          "uptime": 0.8787878787878788,
           "down": 0,
-          "degraded": 7
+          "degraded": 8
         }
       ],
-      "uptime90": 0.9970106696372495
+      "uptime90": 0.9968604494870293
     },
     {
       "id": "auth",
@@ -581,7 +581,7 @@
       "description": "Sign-in, identity, single sign-on and workspace federation.",
       "group": "cloud",
       "status": "degraded",
-      "latencyMs": 618,
+      "latencyMs": 552,
       "history": [
         {
           "date": "2026-09-16",
@@ -1119,12 +1119,12 @@
         },
         {
           "date": "2026-12-14",
-          "uptime": 0.8923076923076924,
+          "uptime": 0.8787878787878788,
           "down": 1,
-          "degraded": 6
+          "degraded": 7
         }
       ],
-      "uptime90": 0.9945340027597084
+      "uptime90": 0.9943837826094881
     },
     {
       "id": "networking",
@@ -1132,7 +1132,7 @@
       "description": "Company feed, posts, audience and messaging.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 618,
+      "latencyMs": 552,
       "history": [
         {
           "date": "2026-09-16",
@@ -1670,12 +1670,12 @@
         },
         {
           "date": "2026-12-14",
-          "uptime": 0.9692307692307692,
+          "uptime": 0.9696969696969697,
           "down": 1,
           "degraded": 1
         }
       ],
-      "uptime90": 0.994943497056236
+      "uptime90": 0.9949486770614161
     },
     {
       "id": "organization",
@@ -1683,7 +1683,7 @@
       "description": "Employee records, jobs, compensation and workflows.",
       "group": "cloud",
       "status": "degraded",
-      "latencyMs": 618,
+      "latencyMs": 552,
       "history": [
         {
           "date": "2026-09-16",
@@ -2221,12 +2221,12 @@
         },
         {
           "date": "2026-12-14",
-          "uptime": 0.8923076923076924,
+          "uptime": 0.8787878787878788,
           "down": 1,
-          "degraded": 6
+          "degraded": 7
         }
       ],
-      "uptime90": 0.9910756135273356
+      "uptime90": 0.9909253933771154
     },
     {
       "id": "notifications",
@@ -2234,7 +2234,7 @@
       "description": "Email, push and in-app notifications.",
       "group": "cloud",
       "status": "degraded",
-      "latencyMs": 618,
+      "latencyMs": 552,
       "history": [
         {
           "date": "2026-09-16",
@@ -2772,12 +2772,12 @@
         },
         {
           "date": "2026-12-14",
-          "uptime": 0.8769230769230769,
+          "uptime": 0.8636363636363636,
           "down": 0,
-          "degraded": 8
+          "degraded": 9
         }
       ],
-      "uptime90": 0.993917856030595
+      "uptime90": 0.9937702258829648
     },
     {
       "id": "database",
@@ -2785,7 +2785,7 @@
       "description": "Primary PostgreSQL data store.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 618,
+      "latencyMs": 552,
       "history": [
         {
           "date": "2026-09-16",
@@ -3336,7 +3336,7 @@
       "description": "Async processing: projections, schedulers, integrations.",
       "group": "cloud",
       "status": "degraded",
-      "latencyMs": 618,
+      "latencyMs": 552,
       "history": [
         {
           "date": "2026-09-16",
@@ -3874,12 +3874,12 @@
         },
         {
           "date": "2026-12-14",
-          "uptime": 0.9076923076923077,
+          "uptime": 0.8939393939393939,
           "down": 0,
-          "degraded": 6
+          "degraded": 7
         }
       ],
-      "uptime90": 0.998064125108624
+      "uptime90": 0.9979113149558139
     }
   ],
   "activeIncidents": [
@@ -3888,6 +3888,11 @@
       "resolvedAt": null,
       "eta": null,
       "updates": [
+        {
+          "at": "2026-12-14T17:42:00.000Z",
+          "status": "monitoring",
+          "body": "Since 15:30 UTC requests are completing normally and we have seen no further errors. Microsoft has closed the Azure Service Bus incident and no longer lists the Azure DNS issue as active. We are monitoring to confirm the platform stays stable before we close this incident."
+        },
         {
           "at": "2026-12-14T15:30:00.000Z",
           "status": "identified",
@@ -3904,7 +3909,7 @@
         "notifications",
         "background"
       ],
-      "status": "identified",
+      "status": "monitoring",
       "startedAt": "2026-12-14T10:57:00.000Z"
     }
   ],
@@ -3994,6 +3999,11 @@
       "eta": null,
       "updates": [
         {
+          "at": "2026-12-14T17:42:00.000Z",
+          "status": "monitoring",
+          "body": "Since 15:30 UTC requests are completing normally and we have seen no further errors. Microsoft has closed the Azure Service Bus incident and no longer lists the Azure DNS issue as active. We are monitoring to confirm the platform stays stable before we close this incident."
+        },
+        {
           "at": "2026-12-14T15:30:00.000Z",
           "status": "identified",
           "body": "Since 10:57 UTC some requests have been slow or have failed intermittently, including sign-in and loading pages. The cause is an ongoing Microsoft Azure incident: intermittent DNS resolution failures in Azure DNS, which sometimes stop our application from opening new connections to its database. Our database itself is healthy. Microsoft also reports an active Azure Service Bus incident in West Europe (tracking ID 2J3S-G40), so emails and notifications may arrive late. If an action fails, please try it again. We are following Microsoft's updates and will post here when the service is back to normal."
@@ -4009,7 +4019,7 @@
         "notifications",
         "background"
       ],
-      "status": "identified",
+      "status": "monitoring",
       "startedAt": "2026-12-14T10:57:00.000Z"
     },
     {
