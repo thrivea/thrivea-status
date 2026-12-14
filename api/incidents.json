@@ -8,11 +8,16 @@
       "componentIds": [
         "networking"
       ],
-      "status": "investigating",
+      "status": "resolved",
       "startedAt": "2026-12-14T14:30:57.278Z",
-      "resolvedAt": null,
+      "resolvedAt": "2026-12-14T14:46:13.468Z",
       "eta": null,
       "updates": [
+        {
+          "at": "2026-12-14T14:46:13.468Z",
+          "status": "resolved",
+          "body": "Social Feed has recovered and is fully operational again. Automated monitoring confirms healthy responses."
+        },
         {
           "at": "2026-12-14T14:30:57.278Z",
           "status": "investigating",
