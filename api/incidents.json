@@ -8,11 +8,16 @@
       "componentIds": [
         "notifications"
       ],
-      "status": "investigating",
+      "status": "resolved",
       "startedAt": "2026-12-14T11:14:53.146Z",
-      "resolvedAt": null,
+      "resolvedAt": "2026-12-14T11:29:08.020Z",
       "eta": null,
       "updates": [
+        {
+          "at": "2026-12-14T11:29:08.020Z",
+          "status": "resolved",
+          "body": "Notifications & Email has recovered and is fully operational again. Automated monitoring confirms healthy responses."
+        },
         {
           "at": "2026-12-14T11:14:53.146Z",
           "status": "investigating",

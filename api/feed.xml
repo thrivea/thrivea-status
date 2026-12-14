@@ -4,13 +4,13 @@
   <link href="https://status.thrivea.com/feed.xml" rel="self"/>
   <link href="https://status.thrivea.com"/>
   <id>https://status.thrivea.com/</id>
-  <updated>2026-12-14T11:14:53.146Z</updated>
+  <updated>2026-12-14T11:29:08.020Z</updated>
   <entry>
     <id>tag:status.thrivea.com,2026:prod:auto-prod-notifications-1797246893146</id>
-    <title>Notifications &amp; Email degraded performance</title>
-    <updated>2026-12-14T11:14:53.146Z</updated>
+    <title>Notifications &amp; Email degraded performance (resolved)</title>
+    <updated>2026-12-14T11:29:08.020Z</updated>
     <link href="https://status.thrivea.com/#auto-prod-notifications-1797246893146"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;investigating&lt;/strong&gt; — Automated monitoring detected that Notifications &amp;amp; Email is responding slowly or partially. Our team has been alerted.&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;strong&gt;resolved&lt;/strong&gt; — Notifications &amp;amp; Email has recovered and is fully operational again. Automated monitoring confirms healthy responses.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;investigating&lt;/strong&gt; — Automated monitoring detected that Notifications &amp;amp; Email is responding slowly or partially. Our team has been alerted.&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:status.thrivea.com,2026:prod:auto-prod-aggregate-1797245830146</id>
