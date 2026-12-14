@@ -1,6 +1,26 @@
 {
   "incidents": [
     {
+      "id": "auto-prod-networking-1797258657278",
+      "source": "auto",
+      "title": "Social Feed degraded performance",
+      "impact": "minor",
+      "componentIds": [
+        "networking"
+      ],
+      "status": "investigating",
+      "startedAt": "2026-12-14T14:30:57.278Z",
+      "resolvedAt": null,
+      "eta": null,
+      "updates": [
+        {
+          "at": "2026-12-14T14:30:57.278Z",
+          "status": "investigating",
+          "body": "Automated monitoring detected that Social Feed is responding slowly or partially. Our team has been alerted."
+        }
+      ]
+    },
+    {
       "id": "auto-prod-notifications-1797246893146",
       "source": "auto",
       "title": "Notifications & Email degraded performance",
