@@ -17,7 +17,7 @@
     {
       "at": "2026-12-14T17:43:00.000Z",
       "status": "resolved",
-      "body": "Resolved. Requests have been completing normally since 15:30 UTC with no further errors, and Microsoft has closed both underlying Azure incidents (Azure DNS and Service Bus). We apologise for the slowness and interruptions today."
+      "body": "Resolved. Requests have been completing normally since 15:30 UTC with no further errors. Microsoft has closed the Azure Service Bus incident and no longer lists the Azure DNS issue as active. We apologise for the slowness and interruptions today."
     },
     {
       "at": "2026-12-14T17:42:00.000Z",
