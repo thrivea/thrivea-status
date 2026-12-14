@@ -80,6 +80,30 @@
       ]
     },
     {
+      "source": "manual",
+      "resolvedAt": null,
+      "eta": null,
+      "updates": [
+        {
+          "at": "2026-12-14T15:30:00.000Z",
+          "status": "identified",
+          "body": "Since 10:57 UTC some requests have been slow or have failed intermittently, including sign-in and loading pages. The cause is an ongoing Microsoft Azure incident: intermittent DNS resolution failures in Azure DNS, which sometimes stop our application from opening new connections to its database. Our database itself is healthy. Microsoft also reports an active Azure Service Bus incident in West Europe (tracking ID 2J3S-G40), so emails and notifications may arrive late. If an action fails, please try it again. We are following Microsoft's updates and will post here when the service is back to normal."
+        }
+      ],
+      "id": "2026-12-14-azure-dns-slowness",
+      "title": "Slow responses and intermittent errors (Azure DNS and Service Bus incidents)",
+      "impact": "minor",
+      "componentIds": [
+        "api",
+        "auth",
+        "organization",
+        "notifications",
+        "background"
+      ],
+      "status": "identified",
+      "startedAt": "2026-12-14T10:57:00.000Z"
+    },
+    {
       "id": "auto-prod-api-1797235113095",
       "source": "auto",
       "title": "Application API degraded performance",
