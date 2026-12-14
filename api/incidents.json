@@ -1,6 +1,26 @@
 {
   "incidents": [
     {
+      "id": "auto-prod-notifications-1797246893146",
+      "source": "auto",
+      "title": "Notifications & Email degraded performance",
+      "impact": "minor",
+      "componentIds": [
+        "notifications"
+      ],
+      "status": "investigating",
+      "startedAt": "2026-12-14T11:14:53.146Z",
+      "resolvedAt": null,
+      "eta": null,
+      "updates": [
+        {
+          "at": "2026-12-14T11:14:53.146Z",
+          "status": "investigating",
+          "body": "Automated monitoring detected that Notifications & Email is responding slowly or partially. Our team has been alerted."
+        }
+      ]
+    },
+    {
       "id": "auto-prod-aggregate-1797245830146",
       "source": "auto",
       "aggregate": true,
@@ -12,11 +32,16 @@
         "organization",
         "notifications"
       ],
-      "status": "investigating",
+      "status": "resolved",
       "startedAt": "2026-12-14T10:57:10.146Z",
-      "resolvedAt": null,
+      "resolvedAt": "2026-12-14T11:14:53.146Z",
       "eta": null,
       "updates": [
+        {
+          "at": "2026-12-14T11:14:53.146Z",
+          "status": "resolved",
+          "body": "The platform-wide outage has cleared. Any remaining component issues are tracked individually."
+        },
         {
           "at": "2026-12-14T10:57:10.146Z",
           "status": "investigating",

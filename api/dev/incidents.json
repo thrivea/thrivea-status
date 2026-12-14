@@ -8,11 +8,16 @@
       "componentIds": [
         "networking"
       ],
-      "status": "investigating",
+      "status": "resolved",
       "startedAt": "2026-12-14T10:57:10.146Z",
-      "resolvedAt": null,
+      "resolvedAt": "2026-12-14T11:14:53.146Z",
       "eta": null,
       "updates": [
+        {
+          "at": "2026-12-14T11:14:53.146Z",
+          "status": "resolved",
+          "body": "Social Feed has recovered and is fully operational again. Automated monitoring confirms healthy responses."
+        },
         {
           "at": "2026-12-14T10:57:10.146Z",
           "status": "investigating",
@@ -28,11 +33,16 @@
       "componentIds": [
         "api"
       ],
-      "status": "investigating",
+      "status": "resolved",
       "startedAt": "2026-12-14T10:57:10.146Z",
-      "resolvedAt": null,
+      "resolvedAt": "2026-12-14T11:14:53.146Z",
       "eta": null,
       "updates": [
+        {
+          "at": "2026-12-14T11:14:53.146Z",
+          "status": "resolved",
+          "body": "Application API has recovered and is fully operational again. Automated monitoring confirms healthy responses."
+        },
         {
           "at": "2026-12-14T10:57:10.146Z",
           "status": "investigating",
