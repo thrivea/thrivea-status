@@ -2,12 +2,23 @@
   "id": "2026-12-14-azure-dns-slowness",
   "title": "Slow responses and intermittent errors (Azure DNS and Service Bus incidents)",
   "impact": "minor",
-  "componentIds": ["api", "auth", "organization", "notifications", "background"],
-  "status": "identified",
+  "componentIds": [
+    "api",
+    "auth",
+    "organization",
+    "notifications",
+    "background"
+  ],
+  "status": "monitoring",
   "startedAt": "2026-12-14T10:57:00.000Z",
   "resolvedAt": null,
   "eta": null,
   "updates": [
+    {
+      "at": "2026-12-14T17:42:00.000Z",
+      "status": "monitoring",
+      "body": "Since 15:30 UTC requests are completing normally and we have seen no further errors. Microsoft has closed the Azure Service Bus incident and no longer lists the Azure DNS issue as active. We are monitoring to confirm the platform stays stable before we close this incident."
+    },
     {
       "at": "2026-12-14T15:30:00.000Z",
       "status": "identified",
