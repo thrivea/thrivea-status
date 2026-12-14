@@ -1,6 +1,30 @@
 {
   "incidents": [
     {
+      "id": "auto-prod-aggregate-1797245830146",
+      "source": "auto",
+      "aggregate": true,
+      "title": "Major service outage",
+      "impact": "major",
+      "componentIds": [
+        "auth",
+        "networking",
+        "organization",
+        "notifications"
+      ],
+      "status": "investigating",
+      "startedAt": "2026-12-14T10:57:10.146Z",
+      "resolvedAt": null,
+      "eta": null,
+      "updates": [
+        {
+          "at": "2026-12-14T10:57:10.146Z",
+          "status": "investigating",
+          "body": "Automated monitoring detected that multiple services are affected (Authentication & SSO, Social Feed, HR & Organization, Notifications & Email). Our team has been alerted."
+        }
+      ]
+    },
+    {
       "id": "auto-prod-api-1797235113095",
       "source": "auto",
       "title": "Application API degraded performance",
