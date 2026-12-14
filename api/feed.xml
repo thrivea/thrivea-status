@@ -4,7 +4,14 @@
   <link href="https://status.thrivea.com/feed.xml" rel="self"/>
   <link href="https://status.thrivea.com"/>
   <id>https://status.thrivea.com/</id>
-  <updated>2026-12-14T07:48:56.057Z</updated>
+  <updated>2026-12-14T07:58:33.095Z</updated>
+  <entry>
+    <id>tag:status.thrivea.com,2026:prod:auto-prod-api-1797235113095</id>
+    <title>Application API degraded performance</title>
+    <updated>2026-12-14T07:58:33.095Z</updated>
+    <link href="https://status.thrivea.com/#auto-prod-api-1797235113095"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;investigating&lt;/strong&gt; — Automated monitoring detected that Application API is responding slowly or partially. Our team has been alerted.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>tag:status.thrivea.com,2026:prod:auto-prod-aggregate-1796521187763</id>
     <title>Multiple services degraded (resolved)</title>
