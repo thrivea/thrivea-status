@@ -8,11 +8,16 @@
       "componentIds": [
         "api"
       ],
-      "status": "investigating",
+      "status": "resolved",
       "startedAt": "2026-12-18T01:20:37.101Z",
-      "resolvedAt": null,
+      "resolvedAt": "2026-12-18T01:45:15.023Z",
       "eta": null,
       "updates": [
+        {
+          "at": "2026-12-18T01:45:15.023Z",
+          "status": "resolved",
+          "body": "Application API has recovered and is fully operational again. Automated monitoring confirms healthy responses."
+        },
         {
           "at": "2026-12-18T01:36:59.556Z",
           "status": "investigating",
