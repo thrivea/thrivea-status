@@ -4,7 +4,7 @@
       "id": "auto-dev-api-1797815837722",
       "source": "auto",
       "title": "Application API outage",
-      "impact": "major",
+      "impact": "minor",
       "componentIds": [
         "api"
       ],
@@ -13,6 +13,11 @@
       "resolvedAt": null,
       "eta": null,
       "updates": [
+        {
+          "at": "2026-12-21T01:28:13.628Z",
+          "status": "investigating",
+          "body": "Impact updated: Application API is now degraded."
+        },
         {
           "at": "2026-12-21T01:17:17.722Z",
           "status": "investigating",
