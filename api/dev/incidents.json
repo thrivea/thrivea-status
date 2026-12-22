@@ -4,7 +4,7 @@
       "id": "auto-dev-api-1797932138301",
       "source": "auto",
       "title": "Application API degraded performance",
-      "impact": "minor",
+      "impact": "major",
       "componentIds": [
         "api"
       ],
@@ -13,6 +13,11 @@
       "resolvedAt": null,
       "eta": null,
       "updates": [
+        {
+          "at": "2026-12-22T09:53:50.161Z",
+          "status": "investigating",
+          "body": "Impact updated: Application API is now down."
+        },
         {
           "at": "2026-12-22T09:35:38.301Z",
           "status": "investigating",
