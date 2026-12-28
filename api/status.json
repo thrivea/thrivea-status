@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T08:47:14.374Z",
-  "overall": "operational",
+  "generatedAt": "2026-12-28T08:55:44.362Z",
+  "overall": "degraded",
   "environment": {
     "id": "prod",
     "name": "Thrivea Cloud",
@@ -29,8 +29,8 @@
       "name": "Application API",
       "description": "Core gRPC/REST API that the Thrivea web app talks to.",
       "group": "cloud",
-      "status": "operational",
-      "latencyMs": 682,
+      "status": "degraded",
+      "latencyMs": 592,
       "history": [
         {
           "date": "2026-09-30",
@@ -566,12 +566,12 @@
         },
         {
           "date": "2026-12-28",
-          "uptime": 1,
+          "uptime": 0.9736842105263158,
           "down": 0,
-          "degraded": 0
+          "degraded": 1
         }
       ],
-      "uptime90": 0.9978590464916135
+      "uptime90": 0.9975633634638192
     },
     {
       "id": "auth",
@@ -579,7 +579,7 @@
       "description": "Sign-in, identity, single sign-on and workspace federation.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 603,
+      "latencyMs": 553,
       "history": [
         {
           "date": "2026-09-30",
@@ -1128,7 +1128,7 @@
       "description": "Company feed, posts, audience and messaging.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 603,
+      "latencyMs": 553,
       "history": [
         {
           "date": "2026-09-30",
@@ -1677,7 +1677,7 @@
       "description": "Employee records, jobs, compensation and workflows.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 603,
+      "latencyMs": 553,
       "history": [
         {
           "date": "2026-09-30",
@@ -2226,7 +2226,7 @@
       "description": "Email, push and in-app notifications.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 603,
+      "latencyMs": 553,
       "history": [
         {
           "date": "2026-09-30",
@@ -2775,7 +2775,7 @@
       "description": "Primary PostgreSQL data store.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 603,
+      "latencyMs": 553,
       "history": [
         {
           "date": "2026-09-30",
@@ -3324,7 +3324,7 @@
       "description": "Async processing: projections, schedulers, integrations.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 603,
+      "latencyMs": 553,
       "history": [
         {
           "date": "2026-09-30",
@@ -3868,8 +3868,49 @@
       "uptime90": 0.9983977872901948
     }
   ],
-  "activeIncidents": [],
+  "activeIncidents": [
+    {
+      "id": "auto-prod-api-1798448144362",
+      "source": "auto",
+      "title": "Application API degraded performance",
+      "impact": "minor",
+      "componentIds": [
+        "api"
+      ],
+      "status": "investigating",
+      "startedAt": "2026-12-28T08:55:44.362Z",
+      "resolvedAt": null,
+      "eta": null,
+      "updates": [
+        {
+          "at": "2026-12-28T08:55:44.362Z",
+          "status": "investigating",
+          "body": "Automated monitoring detected that Application API is responding slowly or partially. Our team has been alerted."
+        }
+      ]
+    }
+  ],
   "recentIncidents": [
+    {
+      "id": "auto-prod-api-1798448144362",
+      "source": "auto",
+      "title": "Application API degraded performance",
+      "impact": "minor",
+      "componentIds": [
+        "api"
+      ],
+      "status": "investigating",
+      "startedAt": "2026-12-28T08:55:44.362Z",
+      "resolvedAt": null,
+      "eta": null,
+      "updates": [
+        {
+          "at": "2026-12-28T08:55:44.362Z",
+          "status": "investigating",
+          "body": "Automated monitoring detected that Application API is responding slowly or partially. Our team has been alerted."
+        }
+      ]
+    },
     {
       "id": "auto-prod-networking-1797258657278",
       "source": "auto",

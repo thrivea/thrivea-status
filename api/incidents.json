@@ -1,6 +1,26 @@
 {
   "incidents": [
     {
+      "id": "auto-prod-api-1798448144362",
+      "source": "auto",
+      "title": "Application API degraded performance",
+      "impact": "minor",
+      "componentIds": [
+        "api"
+      ],
+      "status": "investigating",
+      "startedAt": "2026-12-28T08:55:44.362Z",
+      "resolvedAt": null,
+      "eta": null,
+      "updates": [
+        {
+          "at": "2026-12-28T08:55:44.362Z",
+          "status": "investigating",
+          "body": "Automated monitoring detected that Application API is responding slowly or partially. Our team has been alerted."
+        }
+      ]
+    },
+    {
       "id": "auto-prod-networking-1797258657278",
       "source": "auto",
       "title": "Social Feed degraded performance",
