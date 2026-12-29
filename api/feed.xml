@@ -4,7 +4,7 @@
   <link href="https://status.thrivea.com/feed.xml" rel="self"/>
   <link href="https://status.thrivea.com"/>
   <id>https://status.thrivea.com/</id>
-  <updated>2026-12-28T23:55:12.086Z</updated>
+  <updated>2026-12-29T00:28:08.201Z</updated>
   <entry>
     <id>tag:status.thrivea.com,2026:prod:auto-prod-api-1798448144362</id>
     <title>Application API degraded performance (resolved)</title>
