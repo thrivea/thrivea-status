@@ -26,31 +26,6 @@
       ]
     },
     {
-      "id": "auto-prod-networking-1797258657278",
-      "source": "auto",
-      "title": "Social Feed degraded performance",
-      "impact": "minor",
-      "componentIds": [
-        "networking"
-      ],
-      "status": "resolved",
-      "startedAt": "2026-12-14T14:30:57.278Z",
-      "resolvedAt": "2026-12-14T14:46:13.468Z",
-      "eta": null,
-      "updates": [
-        {
-          "at": "2026-12-14T14:46:13.468Z",
-          "status": "resolved",
-          "body": "Social Feed has recovered and is fully operational again. Automated monitoring confirms healthy responses."
-        },
-        {
-          "at": "2026-12-14T14:30:57.278Z",
-          "status": "investigating",
-          "body": "Automated monitoring detected that Social Feed is responding slowly or partially. Our team has been alerted."
-        }
-      ]
-    },
-    {
       "source": "manual",
       "resolvedAt": "2026-12-14T15:30:00.000Z",
       "eta": null,
