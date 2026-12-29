@@ -139,31 +139,6 @@
       "startedAt": "2026-12-14T10:57:00.000Z"
     },
     {
-      "id": "auto-prod-api-1797235113095",
-      "source": "auto",
-      "title": "Application API degraded performance",
-      "impact": "minor",
-      "componentIds": [
-        "api"
-      ],
-      "status": "resolved",
-      "startedAt": "2026-12-14T07:58:33.095Z",
-      "resolvedAt": "2026-12-14T08:22:53.336Z",
-      "eta": null,
-      "updates": [
-        {
-          "at": "2026-12-14T08:22:53.336Z",
-          "status": "resolved",
-          "body": "Application API has recovered and is fully operational again. Automated monitoring confirms healthy responses."
-        },
-        {
-          "at": "2026-12-14T07:58:33.095Z",
-          "status": "investigating",
-          "body": "Automated monitoring detected that Application API is responding slowly or partially. Our team has been alerted."
-        }
-      ]
-    },
-    {
       "source": "manual",
       "resolvedAt": "2026-07-03T07:21:00.000Z",
       "eta": null,
