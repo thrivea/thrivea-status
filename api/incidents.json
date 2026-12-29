@@ -76,35 +76,6 @@
       ]
     },
     {
-      "id": "auto-prod-aggregate-1797245830146",
-      "source": "auto",
-      "aggregate": true,
-      "title": "Major service outage",
-      "impact": "major",
-      "componentIds": [
-        "auth",
-        "networking",
-        "organization",
-        "notifications"
-      ],
-      "status": "resolved",
-      "startedAt": "2026-12-14T10:57:10.146Z",
-      "resolvedAt": "2026-12-14T11:14:53.146Z",
-      "eta": null,
-      "updates": [
-        {
-          "at": "2026-12-14T11:14:53.146Z",
-          "status": "resolved",
-          "body": "The platform-wide outage has cleared. Any remaining component issues are tracked individually."
-        },
-        {
-          "at": "2026-12-14T10:57:10.146Z",
-          "status": "investigating",
-          "body": "Automated monitoring detected that multiple services are affected (Authentication & SSO, Social Feed, HR & Organization, Notifications & Email). Our team has been alerted."
-        }
-      ]
-    },
-    {
       "source": "manual",
       "resolvedAt": "2026-12-14T15:30:00.000Z",
       "eta": null,
