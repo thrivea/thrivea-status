@@ -504,36 +504,6 @@
           "body": "Automated monitoring detected that Application API is responding slowly or partially. Our team has been alerted."
         }
       ]
-    },
-    {
-      "id": "auto-dev-api-1797512985534",
-      "source": "auto",
-      "title": "Application API degraded performance",
-      "impact": "major",
-      "componentIds": [
-        "api"
-      ],
-      "status": "resolved",
-      "startedAt": "2026-12-17T13:09:45.534Z",
-      "resolvedAt": "2026-12-17T13:43:43.351Z",
-      "eta": null,
-      "updates": [
-        {
-          "at": "2026-12-17T13:43:43.351Z",
-          "status": "resolved",
-          "body": "Application API has recovered and is fully operational again. Automated monitoring confirms healthy responses."
-        },
-        {
-          "at": "2026-12-17T13:20:59.462Z",
-          "status": "investigating",
-          "body": "Impact updated: Application API is now down."
-        },
-        {
-          "at": "2026-12-17T13:09:45.534Z",
-          "status": "investigating",
-          "body": "Automated monitoring detected that Application API is responding slowly or partially. Our team has been alerted."
-        }
-      ]
     }
   ]
 }
