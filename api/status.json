@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T09:25:42.838Z",
+  "generatedAt": "2027-01-01T09:35:31.738Z",
   "overall": "operational",
   "environment": {
     "id": "prod",
@@ -30,7 +30,7 @@
       "description": "Core gRPC/REST API that the Thrivea web app talks to.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 636,
+      "latencyMs": 825,
       "history": [
         {
           "date": "2026-10-04",
