@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T23:53:53.004Z",
+  "generatedAt": "2027-01-01T00:26:47.834Z",
   "overall": "operational",
   "environment": {
     "id": "dev",
@@ -30,14 +30,8 @@
       "description": "Core gRPC/REST API on the dev environment.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 732,
+      "latencyMs": 617,
       "history": [
-        {
-          "date": "2026-10-03",
-          "uptime": 0.975,
-          "down": 1,
-          "degraded": 0
-        },
         {
           "date": "2026-10-04",
           "uptime": 1,
@@ -571,9 +565,15 @@
           "uptime": 1,
           "down": 0,
           "degraded": 0
+        },
+        {
+          "date": "2027-01-01",
+          "uptime": 1,
+          "down": 0,
+          "degraded": 0
         }
       ],
-      "uptime90": 0.9880521884335498
+      "uptime90": 0.9883299662113276
     },
     {
       "id": "auth",
@@ -581,14 +581,8 @@
       "description": "Sign-in, identity, single sign-on and workspace federation.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 716,
+      "latencyMs": 619,
       "history": [
-        {
-          "date": "2026-10-03",
-          "uptime": 1,
-          "down": 0,
-          "degraded": 0
-        },
         {
           "date": "2026-10-04",
           "uptime": 1,
@@ -1119,6 +1113,12 @@
         },
         {
           "date": "2026-12-31",
+          "uptime": 1,
+          "down": 0,
+          "degraded": 0
+        },
+        {
+          "date": "2027-01-01",
           "uptime": 1,
           "down": 0,
           "degraded": 0
@@ -1132,14 +1132,8 @@
       "description": "Company feed, posts, audience and messaging.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 716,
+      "latencyMs": 619,
       "history": [
-        {
-          "date": "2026-10-03",
-          "uptime": 1,
-          "down": 0,
-          "degraded": 0
-        },
         {
           "date": "2026-10-04",
           "uptime": 1,
@@ -1670,6 +1664,12 @@
         },
         {
           "date": "2026-12-31",
+          "uptime": 1,
+          "down": 0,
+          "degraded": 0
+        },
+        {
+          "date": "2027-01-01",
           "uptime": 1,
           "down": 0,
           "degraded": 0
@@ -1683,14 +1683,8 @@
       "description": "Employee records, jobs, compensation and workflows.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 716,
+      "latencyMs": 619,
       "history": [
-        {
-          "date": "2026-10-03",
-          "uptime": 1,
-          "down": 0,
-          "degraded": 0
-        },
         {
           "date": "2026-10-04",
           "uptime": 1,
@@ -2224,6 +2218,12 @@
           "uptime": 1,
           "down": 0,
           "degraded": 0
+        },
+        {
+          "date": "2027-01-01",
+          "uptime": 1,
+          "down": 0,
+          "degraded": 0
         }
       ],
       "uptime90": 0.9984936218808101
@@ -2234,14 +2234,8 @@
       "description": "Email, push and in-app notifications.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 716,
+      "latencyMs": 619,
       "history": [
-        {
-          "date": "2026-10-03",
-          "uptime": 1,
-          "down": 0,
-          "degraded": 0
-        },
         {
           "date": "2026-10-04",
           "uptime": 1,
@@ -2775,6 +2769,12 @@
           "uptime": 1,
           "down": 0,
           "degraded": 0
+        },
+        {
+          "date": "2027-01-01",
+          "uptime": 1,
+          "down": 0,
+          "degraded": 0
         }
       ],
       "uptime90": 0.9983802431960029
@@ -2785,14 +2785,8 @@
       "description": "Primary PostgreSQL data store.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 716,
+      "latencyMs": 619,
       "history": [
-        {
-          "date": "2026-10-03",
-          "uptime": 1,
-          "down": 0,
-          "degraded": 0
-        },
         {
           "date": "2026-10-04",
           "uptime": 1,
@@ -3326,6 +3320,12 @@
           "uptime": 1,
           "down": 0,
           "degraded": 0
+        },
+        {
+          "date": "2027-01-01",
+          "uptime": 1,
+          "down": 0,
+          "degraded": 0
         }
       ],
       "uptime90": 0.9987227169552659
@@ -3336,14 +3336,8 @@
       "description": "Async processing: projections, schedulers, integrations.",
       "group": "cloud",
       "status": "operational",
-      "latencyMs": 716,
+      "latencyMs": 619,
       "history": [
-        {
-          "date": "2026-10-03",
-          "uptime": 1,
-          "down": 0,
-          "degraded": 0
-        },
         {
           "date": "2026-10-04",
           "uptime": 1,
@@ -3874,6 +3868,12 @@
         },
         {
           "date": "2026-12-31",
+          "uptime": 1,
+          "down": 0,
+          "degraded": 0
+        },
+        {
+          "date": "2027-01-01",
           "uptime": 1,
           "down": 0,
           "degraded": 0
