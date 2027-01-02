@@ -449,36 +449,6 @@
           "body": "Automated monitoring detected that Application API is responding slowly or partially. Our team has been alerted."
         }
       ]
-    },
-    {
-      "id": "auto-dev-api-1797556837101",
-      "source": "auto",
-      "title": "Application API outage",
-      "impact": "minor",
-      "componentIds": [
-        "api"
-      ],
-      "status": "resolved",
-      "startedAt": "2026-12-18T01:20:37.101Z",
-      "resolvedAt": "2026-12-18T01:45:15.023Z",
-      "eta": null,
-      "updates": [
-        {
-          "at": "2026-12-18T01:45:15.023Z",
-          "status": "resolved",
-          "body": "Application API has recovered and is fully operational again. Automated monitoring confirms healthy responses."
-        },
-        {
-          "at": "2026-12-18T01:36:59.556Z",
-          "status": "investigating",
-          "body": "Impact updated: Application API is now degraded."
-        },
-        {
-          "at": "2026-12-18T01:20:37.101Z",
-          "status": "investigating",
-          "body": "Automated monitoring detected that Application API is unreachable / failing health checks. Our team has been alerted."
-        }
-      ]
     }
   ]
 }
